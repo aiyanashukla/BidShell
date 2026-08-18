@@ -1,0 +1,165 @@
+{
+  "dataset": {
+    "source": "UCI Machine Learning Repository \u2014 Shill Bidding Dataset (id=562)",
+    "raw_rows": 6321,
+    "raw_columns": 13,
+    "rows_after_cleaning": 6321,
+    "class_distribution": {
+      "0": 5646,
+      "1": 675
+    },
+    "class_distribution_pct": {
+      "0": 89.32,
+      "1": 10.68
+    }
+  },
+  "clean_report": {
+    "rows_before": 6321,
+    "duplicates_removed": 0,
+    "missing_values_found": 0,
+    "rows_after": 6321
+  },
+  "features": {
+    "final_feature_count": 13,
+    "final_feature_names": [
+      "Bidder_Tendency",
+      "Bidding_Ratio",
+      "Successive_Outbidding",
+      "Last_Bidding",
+      "Auction_Bids",
+      "Starting_Price_Average",
+      "Early_Bidding",
+      "Winning_Ratio",
+      "Auction_Duration",
+      "Price_Driving_Score",
+      "Bid_Timing_Spread",
+      "Bidder_Auction_Count",
+      "Auction_Bidder_Count"
+    ],
+    "engineered_features": [
+      "Price_Driving_Score",
+      "Bid_Timing_Spread",
+      "Bidder_Auction_Count",
+      "Auction_Bidder_Count"
+    ]
+  },
+  "pca": {
+    "components_for_90pct_variance": 8,
+    "total_original_features": 13,
+    "explained_variance_ratio": [
+      0.2718586595457134,
+      0.20382456781937114,
+      0.11325562582140156,
+      0.09545546830026695,
+      0.0785289057599578,
+      0.07603169490773526,
+      0.048007826529489026,
+      0.03928457953888285,
+      0.03625021834875459,
+      0.019385325786180067,
+      0.013054912877380092,
+      0.005062214764867279,
+      4.7990850655532743e-17
+    ],
+    "cumulative_explained_variance": [
+      0.2718586595457134,
+      0.47568322736508456,
+      0.5889388531864861,
+      0.684394321486753,
+      0.7629232272467108,
+      0.8389549221544461,
+      0.8869627486839351,
+      0.926247328222818,
+      0.9624975465715726,
+      0.9818828723577526,
+      0.9949377852351328,
+      1.0,
+      1.0
+    ]
+  },
+  "train_test_split": {
+    "test_size": 0.25,
+    "train_rows": 4740,
+    "test_rows": 1581,
+    "random_state": 42
+  },
+  "results": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.981,
+      "Precision": 0.8528,
+      "Recall": 0.9941,
+      "F1": 0.918,
+      "ROC-AUC": 0.9958
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.9766,
+      "Precision": 0.8235,
+      "Recall": 0.9941,
+      "F1": 0.9008,
+      "ROC-AUC": 0.9954
+    },
+    {
+      "Model": "Random Forest (optional)",
+      "Accuracy": 0.9829,
+      "Precision": 0.866,
+      "Recall": 0.9941,
+      "F1": 0.9256,
+      "ROC-AUC": 0.9988
+    },
+    {
+      "Model": "Logistic Regression (PCA)",
+      "Accuracy": 0.9772,
+      "Precision": 0.8342,
+      "Recall": 0.9822,
+      "F1": 0.9022,
+      "ROC-AUC": 0.9946
+    }
+  ],
+  "logreg_top_coefficients": {
+    "Auction_Bids": -0.1708,
+    "Bid_Timing_Spread": 0.0018,
+    "Auction_Bidder_Count": 0.0699,
+    "Price_Driving_Score": 0.0915,
+    "Bidding_Ratio": 0.0936,
+    "Early_Bidding": 0.1017,
+    "Last_Bidding": 0.1025,
+    "Starting_Price_Average": 0.2034,
+    "Auction_Duration": 0.318,
+    "Bidder_Auction_Count": 0.3422,
+    "Bidder_Tendency": 0.5835,
+    "Winning_Ratio": 2.0443,
+    "Successive_Outbidding": 3.801
+  },
+  "decision_tree_feature_importance": {
+    "Bidding_Ratio": 0.0,
+    "Auction_Bids": 0.0,
+    "Starting_Price_Average": 0.0,
+    "Bidder_Auction_Count": 0.0,
+    "Last_Bidding": 0.0,
+    "Bid_Timing_Spread": 0.0,
+    "Auction_Bidder_Count": 0.0,
+    "Successive_Outbidding": 0.0012,
+    "Bidder_Tendency": 0.0013,
+    "Winning_Ratio": 0.0017,
+    "Early_Bidding": 0.0032,
+    "Auction_Duration": 0.0106,
+    "Price_Driving_Score": 0.982
+  },
+  "random_forest_feature_importance": {
+    "Starting_Price_Average": 0.0021,
+    "Bidder_Auction_Count": 0.0039,
+    "Auction_Bidder_Count": 0.0039,
+    "Early_Bidding": 0.0049,
+    "Auction_Duration": 0.0064,
+    "Auction_Bids": 0.007,
+    "Last_Bidding": 0.007,
+    "Bidder_Tendency": 0.0295,
+    "Bid_Timing_Spread": 0.0719,
+    "Winning_Ratio": 0.0867,
+    "Bidding_Ratio": 0.1314,
+    "Successive_Outbidding": 0.3026,
+    "Price_Driving_Score": 0.3426
+  }
+}
