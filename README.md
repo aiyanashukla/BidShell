@@ -1,4 +1,4 @@
-# BidShield | Online Auction Fraud Detection
+# BidShell | Online Auction Fraud Detection
 
 A machine learning system for detecting potential shill bidders in online auctions using behavioral feature engineering, Principal Component Analysis, Logistic Regression, and Decision Trees.
 
